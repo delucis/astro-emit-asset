@@ -24,8 +24,8 @@ importers:
         specifier: ^0.4.6
         version: 0.4.6
       '@astrojs/starlight':
-        specifier: ^0.43.3
-        version: 0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
+        specifier: ^0.43.4
+        version: 0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
       astro:
         specifier: ^7.4.4
         version: 7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1)
@@ -40,10 +40,10 @@ importers:
         version: 0.35.6(@types/node@26.6.12)
       starlight-package-managers:
         specifier: ^0.13.1
-        version: 0.13.1(@astrojs/starlight@0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3))
+        version: 0.13.1(@astrojs/starlight@0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3))
       starlight-theme-flexoki:
         specifier: ^0.3.0
-        version: 0.3.0(@astrojs/starlight@0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3))
+        version: 0.3.0(@astrojs/starlight@0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3))
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -189,8 +189,8 @@ packages:
   '@astrojs/sitemap@3.7.6':
     resolution: {integrity: sha512-QEKD3ubC0iJxpNzC4KvcKdxSP97U5SjuQ16+VkmUwx1TT+Hq7TIV8QGm/d2pvkN6+3GqGXLRzm7j6lZxHETm3A==}
 
-  '@astrojs/starlight@0.43.3':
-    resolution: {integrity: sha512-/VsF4gyWoJeoVvjWe40xHrL6b7SOWX72UPbvaVb8jeMso9GVWn9zY2OxjLWZLHr899D2fy+l9szFGsti3mfFvA==}
+  '@astrojs/starlight@0.43.4':
+    resolution: {integrity: sha512-rykVQSfSuXYknY2rMJlNvFBtNEFDU8WJV1eZJC67k7MF3WmyfPc5CIj7GjW6+1J5CKQ3w+vLyStVJgWfor/ECQ==}
     peerDependencies:
       '@astrojs/markdown-remark': ^7.3.0
       astro: ^7.2.10
@@ -2353,7 +2353,7 @@ snapshots:
       sitemap: 10.0.0
       zod: 4.6.7
 
-  '@astrojs/starlight@0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)':
+  '@astrojs/starlight@0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
       '@astrojs/markdown-satteri': 0.4.6
       '@astrojs/mdx': 8.1.6(@astrojs/markdown-satteri@0.4.6)(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))
@@ -4123,13 +4123,13 @@ snapshots:
 
   space-separated-tokens@2.0.2: {}
 
-  starlight-package-managers@0.13.1(@astrojs/starlight@0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)):
+  starlight-package-managers@0.13.1(@astrojs/starlight@0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)):
     dependencies:
-      '@astrojs/starlight': 0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
+      '@astrojs/starlight': 0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
 
-  starlight-theme-flexoki@0.3.0(@astrojs/starlight@0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)):
+  starlight-theme-flexoki@0.3.0(@astrojs/starlight@0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)):
     dependencies:
-      '@astrojs/starlight': 0.43.3(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
+      '@astrojs/starlight': 0.43.4(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.1)(yaml@2.9.1))(supports-color@7.2.0)(typescript@6.0.3)
 
   std-env@4.3.0: {}
 
